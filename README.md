@@ -1,2 +1,24 @@
-# portfolio
-Vaishali Sharma — software developer portfolio, React and Tailwind CSS, featured projects, resume and recruiter quick view.
+# Vaishali Sharma — Developer Portfolio
+
+Responsive personal portfolio showcasing software engineering experience, technical skills, education, certifications, and two featured projects.
+
+**Live website:** https://vaiishalisharma01-blip.github.io/portfolio/
+
+## Highlights
+- CropSense AI and Resume Match Lab project case studies, with live demos and source links.
+- Recruiter quick view and downloadable public resume.
+- Interactive terminal, resume-based portfolio assistant, project filters, skill search and keyboard navigation.
+- Responsive design with React, Vite and Tailwind CSS.
+
+## Local development
+```bash
+npm ci
+npm run dev
+```
+
+Production build:
+```bash
+npm run build -- --base=/portfolio/
+```
+
+GitHub Actions automatically publishes changes to GitHub Pages. The portfolio uses no server-side API or secret credentials. The public resume omits direct email and phone contact details; LinkedIn and GitHub links are provided.
