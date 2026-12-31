@@ -1,11 +1,11 @@
 # Vaishali Sharma — Developer Portfolio
 
-Responsive personal portfolio showcasing software engineering experience, technical skills, education, certifications, and two featured projects.
+Responsive personal portfolio showcasing software engineering experience, technical skills, education, certifications, and three featured projects.
 
 **Live website:** https://vaiishalisharma01-blip.github.io/portfolio/
 
 ## Highlights
-- CropSense AI and Resume Match Lab project case studies, with live demos and source links.
+- CropSense AI, Resume Match Lab and iBuilt-This App project case studies, with live demos and source links.
 - Recruiter quick view and downloadable public resume.
 - Interactive terminal, resume-based portfolio assistant, project filters, skill search and keyboard navigation.
 - Responsive design with React, Vite and Tailwind CSS.
